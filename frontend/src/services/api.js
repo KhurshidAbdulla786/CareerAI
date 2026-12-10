@@ -91,4 +91,16 @@ export const skillsAPI = {
     api.post('/skills/generate-roadmap', { careerGoal, currentSkills, targetRole }),
 };
 
+// Payment API
+export const paymentAPI = {
+  getPlans: () => api.get('/payment/plans'),
+  createStripeSession: (plan) => api.post('/payment/stripe/create-session', { plan }),
+  createEsewaOrder: (plan) => api.post('/payment/esewa/create-order', { plan }),
+  getSubscription: () => api.get('/payment/subscription'),
+  uploadAvatar: (formData) => api.post('/auth/upload-avatar', formData, {
+    headers: { 'Content-Type': 'multipart/form-data' }
+  }),
+};
+
+
 export default api;
