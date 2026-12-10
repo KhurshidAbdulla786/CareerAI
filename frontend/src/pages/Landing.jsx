@@ -61,32 +61,31 @@ const itemVariants = {
 
 const Landing = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900">
+    <div className="min-h-screen bg-slate-50 text-slate-900">
       {/* Hero Section */}
-      <div className="relative overflow-hidden">
-        {/* Animated background particles */}
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute -top-40 -right-40 w-80 h-80 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse" />
-          <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-cyan-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse delay-1000" />
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-pulse delay-2000" />
+      <div className="relative overflow-hidden bg-gradient-to-b from-blue-50/50 via-white to-slate-50 border-b border-slate-200">
+        {/* Ambient background glow */}
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <div className="absolute -top-40 -right-40 w-96 h-96 bg-blue-400/10 rounded-full blur-3xl" />
+          <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-cyan-400/10 rounded-full blur-3xl" />
         </div>
 
         {/* Navbar for Landing */}
-        <nav className="relative z-10 px-4 sm:px-6 lg:px-8 py-4">
+        <nav className="relative z-10 px-4 sm:px-6 lg:px-8 py-5 border-b border-slate-200/80 bg-white/80 backdrop-blur-md">
           <div className="max-w-7xl mx-auto flex justify-between items-center">
             <div className="flex items-center space-x-2">
-              <span className="text-2xl font-bold text-white">CareerAI</span>
+              <span className="text-2xl font-bold text-slate-900 tracking-tight">CareerAI</span>
             </div>
             <div className="flex items-center space-x-4">
               <Link
                 to="/login"
-                className="px-6 py-2.5 text-sm font-medium text-gray-300 hover:text-white transition-colors"
+                className="px-5 py-2.5 text-sm font-semibold text-slate-700 hover:text-slate-900 transition-colors"
               >
                 Log In
               </Link>
               <Link
                 to="/register"
-                className="px-6 py-2.5 text-sm font-medium text-white bg-gradient-to-r from-purple-600 to-blue-500 rounded-xl hover:from-purple-700 hover:to-blue-600 transition-all shadow-lg hover:shadow-purple-500/25"
+                className="px-5 py-2.5 text-sm font-semibold text-white bg-blue-700 rounded-xl hover:bg-blue-800 transition-all shadow-sm"
               >
                 Get Started Free
               </Link>
@@ -95,26 +94,26 @@ const Landing = () => {
         </nav>
 
         {/* Hero Content */}
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-32">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-28 text-center">
           <motion.div
             initial="hidden"
             animate="visible"
             variants={containerVariants}
             className="text-center"
           >
-            <motion.div variants={itemVariants} className="inline-block">
-              <span className="px-4 py-2 rounded-full text-sm font-medium bg-purple-500/10 text-purple-300 border border-purple-500/20 mb-6 inline-block">
-                ✨ AI-Powered Career Assistant
+            <motion.div variants={itemVariants} className="inline-block mb-6">
+              <span className="px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-blue-50 text-blue-800 border border-blue-200 inline-flex items-center gap-1.5">
+                ⚡ AI-Powered Career Assistant
               </span>
             </motion.div>
 
             <motion.h1
               variants={itemVariants}
-              className="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-6"
+              className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-slate-950 tracking-tight leading-tight mb-6"
             >
               Your AI Career Mentor
               <br />
-              <span className="bg-gradient-to-r from-purple-400 to-cyan-400 text-transparent bg-clip-text">
+              <span className="text-blue-700">
                 & CV Analyzer
               </span>
             </motion.h1>
